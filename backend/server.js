@@ -52,10 +52,11 @@ app.post("/signup", async (req, res) => {
         res.json({ message: "Signup successful" });
 
     } catch (error) {
-        console.error(error);
+        console.error("Signup error:", error);
         res.status(500).json({ message: "Server error" });
     }
 });
+
 
 // LOGIN
 app.post("/login", async (req, res) => {
